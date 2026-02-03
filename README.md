@@ -42,8 +42,3 @@ This GitHub profile showcases my learning journey, experiments, and projects rel
 > *(You can customize this section by adding specific languages and tools you use — Python, Java, Docker, OWASP tools, etc.)*
 
 ---
-
-## 📊 GitHub Stats
-
-```markdown
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
